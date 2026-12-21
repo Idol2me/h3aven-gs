@@ -1,13 +1,4 @@
 
-
-<p align="center">
-  **h3aven.cc**
-  <br>
-  Ferramentas de personalização e gerenciamento para CS:GO Legacy.
-</p>
-
----
-
 ## Sobre
 
 O **h3aven.cc** é um projeto voltado à personalização e ao gerenciamento de partidas offline no CS:GO Legacy, reunindo diferentes ferramentas em uma única interface.
