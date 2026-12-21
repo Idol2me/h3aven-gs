@@ -1,7 +1,7 @@
-# h3aven.cc
+
 
 <p align="center">
-  **CS:GO GS TOOLBOX**
+  **h3aven.cc**
   <br>
   Ferramentas de personalização e gerenciamento para CS:GO Legacy.
 </p>
